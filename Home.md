@@ -1,4 +1,6 @@
+<div align="center">
 # Welcome to the SafaiOS Official Wiki
+</div>
 
 <div align="center">
 
